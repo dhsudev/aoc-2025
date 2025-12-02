@@ -1,0 +1,23 @@
+{
+  "name": "aoc-2025",
+  "version": "1.0.0",
+  "description": "Lua's solution to the advent of code 2025",
+  "keywords": [
+    "advent-of-cod3"
+  ],
+  "homepage": "https://github.com/dhsudev/aoc-2025#readme",
+  "bugs": {
+    "url": "https://github.com/dhsudev/aoc-2025/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhsudev/aoc-2025.git"
+  },
+  "license": "ISC",
+  "author": "lua-dhsudev",
+  "type": "commonjs",
+  "main": "y",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
